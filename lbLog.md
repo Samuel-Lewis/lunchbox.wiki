@@ -62,3 +62,9 @@ Must be set before any logs are made. Set the threshold of what severity level t
 - `newLevel`: New threshold for application termination
 
 ***
+
+#####`void quickSet(int newLogLevel, int newFileLogLevel, int newQuitLevel)`  #####
+A quick way to set all three levels. Especially useful for short tests.
+- `newLogLevel`: New threshold for visible logs
+- `newFileLogLevel`: New threshold for external logs
+- `newQuitLevel`: New threshold for application termination
