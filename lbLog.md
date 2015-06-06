@@ -1,5 +1,5 @@
 #Lunch Box - lbLog#
-_Utility for run-time logging to external .log files and execution._
+_Jump to [lbLog Code](https://github.com/Samuel-Lewis/Utils-LunchBox/tree/master/lbLog)_
 
 #### How to use ####
 1. Download `lbLog.cpp` and `lbLog.h` and both files to your project.
