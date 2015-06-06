@@ -6,24 +6,32 @@ _Jump to [lbLog Code](https://github.com/Samuel-Lewis/Utils-LunchBox/tree/master
 2. In what ever .cpp or .h you need to log things, include the line: `#include "lbLog.h"`
 3. At the start of your program's execution, you'll need to set your logging thresholds. To do this, look at [`setLogLevel`](#void-setloglevelint-newlevel), [`setFileLogLevel`](#void-setfileloglevelint-newlevel) and [`setQuitLevel`](#void-setquitlevelint-newlevel), eg:  
 ```
-lbLog::setLogLevel(-1);
-lbLog::setFileLogLevel(0);
-lbLog::setQuitLevel(1);
+lbLog::setLogLevel(lbLog::none);
+lbLog::setFileLogLevel(lbLog::all);
+lbLog::setQuitLevel(lbLog::all);
 ```
+or for a short cut, use `lbLog::quickSet(lbLog::none,lbLog::all,lbLog::all);`   
+(See [Log Levels](#log-levels) for more info)
+
 4. Note: This is step is not required if you only want run-time in-application debug logs. If however, you want to output to an external log file, just after setting your levels, call [`startLog()`](#void-startlog).
-5. All set! Now, whenever you want to log a message, include in your code any of the below log level tags, and a message in brackets. Eg: `DEBUG("Hello world!");` or `FATAL("Can't even");`. Special exception for `MARK()`, where no message is given, rather it's just to mark that your program successfully reached this line of code.
+5. All set! Now, whenever you want to log a message, include in your code, any [Log Level](#log-levels), except for `none` and `all`, all in capital letters, and a message in brackets. Eg: `DEBUG("Hello world!");` or `FATAL("Can't even");`. Special exception for `MARK();`, where no message is given, rather it's just to mark that your program successfully reached this line of code.
 
 #### Log Levels ####
-Thresholds for different severities of logging. lbLog will output all log messages equal to and less than the set level, with the exception of -1 and 0.
-- -1 = All logging disabled
-- 0 = All logging enabled
-- 1 = `FATAL` (Recommended Quit level)
-- 2 = `ERROR`
-- 3 = `WARN`
-- 4 = `INFO`
-- 5 = `DEBUG`
-- 6 = `MARK`
+Thresholds for different severities of logging. lbLog will check for all log messages equal to and more severe than the set level. The levels are enums, and can be referenced by:
+- `none`
+- `all`
+- `fatal`
+- `error`
+- `warn`
+- `info`
+- `debug`
+- `mark`  
 
+These can be used in place of any int in the lbLog class. Eg:
+```
+lbLog::setLogLevel(lbLog::all);
+lb::setQuitLevel(lbLog::fatal);
+```
 ***
 
 ###Documentation###
