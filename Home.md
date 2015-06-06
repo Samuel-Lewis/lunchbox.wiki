@@ -1,1 +1,5 @@
-Welcome to the Utils-LunchBox wiki!
+Welcome to the LunchBox wiki!
+A selection of tools to use in C++
+
+Current tools include:
+[lbLog](https://github.com/Samuel-Lewis/Utils-LunchBox/wiki/lbLog) - Run-time and external file logging.
