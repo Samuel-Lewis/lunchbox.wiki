@@ -1,2 +1,2 @@
-Author: Samuel Lewis
-Feel free to ask any questions or comments.
+LunchBox Utilities  
+Feel free to branch, ask questions or leave feedback.
