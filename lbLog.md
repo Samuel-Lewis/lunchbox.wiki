@@ -10,7 +10,7 @@ lbLog::setLogLevel(lbLog::none);
 lbLog::setFileLogLevel(lbLog::all);
 lbLog::setQuitLevel(lbLog::all);
 ```
-or for a short cut, use `lbLog::quickSet(lbLog::none,lbLog::all,lbLog::all);`   
+or for a short cut, use [`lbLog::quickSet`](#void-quicksetint-newloglevel-int-newfileloglevel-int-newquitlevel)   
 (See [Log Levels](#log-levels) for more info)
 
 4. Note: This is step is not required if you only want run-time in-application debug logs. If however, you want to output to an external log file, just after setting your levels, call [`startLog()`](#void-startlog).
@@ -41,10 +41,11 @@ Start logging to an external file. Not needed to produce run-time logs. Default 
 
 ***
 
-#####`void startLog(std::string path, std::string fileName)`  #####
-Same as [`startLog()`](#void-startlog), except with a specified `path` and `fileName`.  
+#####`void startLog(std::string path, std::string fileName, bool addTimeStamp)`  #####
+Same as [`startLog()`](#void-startlog), except with a specified `path` and `fileName`, and the option for a timestamp. Do not include an extension, all logs will be '.log'.
 - `path`: path to file. (Must include trailing forward slash '/')
-- `fileName`: name of file. (Must include file extension. Recommended .log)
+- `fileName`: name of file. Does not need a full name if using timestamp. Eg fileName "" is valid (if addTimeStamp is true)
+- `addTimeStamp`: true to append a timestamp after fileName.
 
 ***
 
