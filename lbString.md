@@ -45,3 +45,9 @@ Searches `myString` for the given `item` and removes all instances of it.
 Splits `myString` into a collection of sub strings, and returns a vector. The string is separated by `delim`, and will not return the `delim` string in any element.
 - `myString`: Standard string you want to split apart
 - `delim`: The delimiter that you want to split your string at.
+
+***
+
+#####`void getAlpha(std::string myString)`  #####
+Strips `myString` down to only letters from the alphabet. This includes the removal of whitespace.
+- `myString`: Standard string you want to reduce.
