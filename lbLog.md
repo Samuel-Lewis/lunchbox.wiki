@@ -1,5 +1,5 @@
 #Lunch Box - lbLog#
-_Jump to [lbLog Code](https://github.com/Samuel-Lewis/lunchbox/tree/master/lbLog)_
+_Jump to [lbLog Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbLog.cpp)_
 
 #### How to use ####
 1. Download `lbLog.cpp` and `lbLog.h` and both files to your project.
