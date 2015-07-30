@@ -16,6 +16,8 @@ or for a short cut, use [`lbLog::quickSet`](#void-quicksetint-newloglevel-int-ne
 4. Note: This is step is not required if you only want run-time in-application debug logs. If however, you want to output to an external log file, just after setting your levels, call [`startLog()`](#void-startlog).
 5. All set! Now, whenever you want to log a message, include in your code, any [Log Level](#log-levels), except for `none` and `all`, all in capital letters, and a message in brackets. Eg: `DEBUG("Hello world!");` or `FATAL("Can't even");`. Special exception for `MARK();`, where no message is given, rather it's just to mark that your program successfully reached this line of code.
 
+For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/examples/lbLog_example.cpp).
+
 #### Log Levels ####
 Thresholds for different severities of logging. lbLog will check for all log messages equal to and more severe than the set level. The levels are enums, and can be referenced by:
 - `none`
