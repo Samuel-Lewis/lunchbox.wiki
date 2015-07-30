@@ -1,5 +1,5 @@
 #Lunch Box - lbString#
-_Jump to [lbString Code](https://github.com/Samuel-Lewis/Utils-LunchBox/tree/master/lbString)_
+_Jump to [lbString Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbString.cpp)_
 
 #### How to use ####
 1. Download and include the .cpp and .h to your project.
