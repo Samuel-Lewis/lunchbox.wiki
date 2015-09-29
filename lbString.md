@@ -2,13 +2,14 @@
 _Jump to [lbString Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbString.cpp)_
 
 #### How to use ####
-1. Download and include the .cpp and .h to your project.
-2. You're all set! There is no initialiser or extra work to be done. You can now call the functions as needed.
+1. Clone the repo into your project
+2. Include `lbString.h` in relevant files.
+3. You're set! To use, call any of the static functions below.
 
 #### Example ####
-More in depth [example](https://github.com/Samuel-Lewis/lunchbox/blob/master/examples/lbString_example.cpp) can be found in the repo
+For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example.cpp).
 ```
-// Split the phrase "I got me some apples" into seperate words
+// Split the phrase "I got me some apples" into separate words
 vector<string> words = lbString::split("I got me some apples", " ");
 
 // Remove all instances of "green" from a phrase
