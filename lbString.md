@@ -1,4 +1,4 @@
-#Lunch Box - lbString#
+#Lunchbox - lbString#
 _Jump to [lbString Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbString.cpp)_
 
 #### How to use ####
