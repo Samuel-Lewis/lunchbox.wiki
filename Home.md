@@ -1,4 +1,4 @@
-##Welcome to the LunchBox wiki!##
+##Welcome to the Lunchbox wiki!##
 A selection of tools to use in C++  
   
 Current tools include:
