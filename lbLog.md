@@ -1,4 +1,4 @@
-#Lunch Box - lbLog#
+#Lunchbox - lbLog#
 _Jump to [lbLog Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbLog.cpp)_
 
 #### How to use ####
