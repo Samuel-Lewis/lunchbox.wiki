@@ -1,5 +1,5 @@
 #Lunchbox - lbRNG#
-_Jump to [lbRNG Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbRNG.h)_
+_Jump to [lbRNG Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/include/lbRNG.h)_
 
 #### How to use ####
 1. Clone the repo into your project
