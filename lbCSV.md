@@ -3,12 +3,12 @@ _Jump to [lbCSV Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/l
 
 #### How to use ####
 1. Clone the repo into your project
-2. Include `lbCSV.h` in relevant files.
-5. You're set! To use, call the the function [`read()`]()
-
-For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example/example.cpp).
+2. Include `lbCSV.h` and `lbLog.h` in relevant files.
+5. You're set! To use, call the the function [`read()`](#table-readstring-filename)
 
 Note: At its current stage, lbCSV relies on lbLog to log any errors, and will crash without it. As long as you include the entire repo, and don't move things around, it should be all good though.
+
+For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example/example.cpp).
 
 #####CSV Format####
 lbCSV reads any text file, and will assume it's in standard CSV format. If there is an error with any of the formatting, you will be given everything up to the error. For an example of a valid CSV file for lbCSV, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example/list.csv).
