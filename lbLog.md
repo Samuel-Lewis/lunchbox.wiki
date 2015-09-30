@@ -8,7 +8,7 @@ _Jump to [lbLog Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/l
 4. (Optional) If you want to start logging to an external file, you need to use [`startLog(...)`](#void-startlogstdstring-path-stdstring-filename-bool-addtimestamp)
 5. You're set! To use, call any of log levels (excluding none and all), in capital letters, and pass it a stringstream (or just string). Eg: `ERROR("Can't find " << name);` or `INFO("Created life!");`
 
-For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example.cpp).
+For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example/example.cpp).
 
 #### Log Levels ####
 Thresholds for different severities of logging. lbLog will check for all log messages equal to and more severe than the set level. The levels are enums, and can be referenced by:
