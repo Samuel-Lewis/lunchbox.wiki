@@ -6,7 +6,7 @@ _Jump to [lbRNG Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/inclu
 2. Include `lbRNG.h` in relevant files.
 3. You're set! To use, call any of the static functions below.
 
-For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example.cpp).
+For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example/example.cpp).
 
 ###Documentation###
 Note: This tool is still in early development, and relies heavily on [C++'s random](http://www.cplusplus.com/reference/random/), hence is dependent on c++11 .
