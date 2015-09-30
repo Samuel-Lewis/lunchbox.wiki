@@ -7,7 +7,7 @@ _Jump to [lbString Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/sr
 3. You're set! To use, call any of the static functions below.
 
 #### Example ####
-For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example.cpp).
+For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example/example.cpp).
 ```
 // Split the phrase "I got me some apples" into separate words
 vector<string> words = lbString::split("I got me some apples", " ");
