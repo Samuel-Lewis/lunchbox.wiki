@@ -4,29 +4,34 @@ _Jump to [lbLog Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/l
 #### How to use ####
 1. Clone the repo into your project
 2. Include `lbLog.h` in relevant files.
-3. Set your log levels by using [`quickSet()`](#void-quicksetint-newloglevel-int-newfileloglevel-int-newquitlevel).
+3. (Optional) Set your log levels by using [`quickSet()`](#void-quicksetint-newloglevel-int-newfileloglevel-int-newquitlevel). 
 4. (Optional) If you want to start logging to an external file, you need to use [`startLog(...)`](#void-startlogstdstring-path-stdstring-filename-bool-addtimestamp)
-5. You're set! To use, call any of log levels (excluding none and all), in capital letters, and pass it a stringstream (or just string). Eg: `ERROR("Can't find " << name);` or `INFO("Created life!");`
+5. You're set! To use, call any of log levels (excluding none and all), in capital letters, and pass it a stringstream (or just string). Eg: `ERROR("Can't find " << name);` or `INFO("Created life!");`. Special exception to `MARK()`, where you pass it no message.
 
 For a working example, see [here](https://github.com/Samuel-Lewis/lunchbox/blob/master/example/example.cpp).
 
 #### Log Levels ####
 Thresholds for different severities of logging. lbLog will check for all log messages equal to and more severe than the set level. The levels are enums, and can be referenced by:
 - `none`
-- `all`
 - `fatal`
 - `error`
 - `warn`
 - `info`
 - `debug`
-- `mark`  
+- `mark`
+- `all`  
 
 These can be used in place of any int in the lbLog class. Eg:
 ```
 lbLog::setLogLevel(lbLog::all);
 lb::setQuitLevel(lbLog::fatal);
 ```
-***
+
+`LogLevel`: Level of logs visible from within the console. Defaults to none.  
+`FileLogLevel`: Level of logs added to the external log file. Defaults to all.  
+`QuitLevel`: Threshold to safely exit the program. Defaults to fatal.  
+
+***  
 
 ###Documentation###
 
@@ -49,25 +54,25 @@ Ends the outputting of logs to the external file. Once the active log file is en
 ***
 
 #####`void setLogLevel(int newLevel)`  #####
-Must be set before run-time logs are visible. Set the threshold of log level that is visible to the user from the console during run-time. See [Log Levels](#log-levels) for the different levels.
+Set the threshold of log level that is visible to the user from the console during run-time. See [Log Levels](#log-levels) for the different levels. If not set, default is none.
 - `newLevel`: New threshold for visible logs
 
 ***
 
 #####`void setFileLogLevel(int newLevel)`  #####
-Must be set before external logs are written to. Set the threshold of log level that is logged to the external file. See [Log Levels](#log-levels) for the different levels.
+Set the threshold of log level that is logged to the external file. See [Log Levels](#log-levels) for the different levels. If not set, default is all.
 - `newLevel`: New threshold for external logs
 
 ***
 
 #####`void setQuitLevel(int newLevel)`  #####
-Must be set before any logs are made. Set the threshold of what severity level the program will terminate, with error code 1. See [Log Levels](#log-levels) for the different levels.
+Set the threshold of what severity level the program will terminate, with error code 1. See [Log Levels](#log-levels) for the different levels. If not set, default is fatal.
 - `newLevel`: New threshold for application termination
 
 ***
 
 #####`void quickSet(int newLogLevel, int newFileLogLevel, int newQuitLevel)`  #####
-A quick way to set all three levels. Especially useful for short tests.
+A quick way to set all three levels.
 - `newLogLevel`: New threshold for visible logs ([`setLogLevel`](#void-setloglevelint-newlevel))
 - `newFileLogLevel`: New threshold for external logs ([`setFileLogLevel`](#void-setfileloglevel-newlevel))
 - `newQuitLevel`: New threshold for application termination ([`setQuitLevel`](#void-setquitlevel-newlevel))
