@@ -17,7 +17,7 @@ Thresholds for different severities of logging. lbLog will check for all log mes
 - `error`
 - `warn`
 - `info`
-- `debug`
+- `log`
 - `mark`
 - `all`  
 
