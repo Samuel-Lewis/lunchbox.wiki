@@ -1,2 +1,2 @@
-LunchBox Utilities  
-Feel free to branch, ask questions or leave feedback.
+The lunchbox toolbox.
+(c) Samuel Lewis 2015.
