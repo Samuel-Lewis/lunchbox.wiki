@@ -4,7 +4,7 @@ _Jump to [lbConfig Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/sr
 #### How to use ####
 1. Clone the repo into your project
 2. Include `lbConfig.h` in relevant files.
-3. Use an instance of lbConfig to load your config file with [`read`](#void-readstdstring-filename)
+3. Use an instance of lbConfig to load your config file with [`read()`](#void-readstdstring-filename)
 4. Get your values using [`.get(string)`](#void-getstdstring-key)
 
 ##### Config file format #####
