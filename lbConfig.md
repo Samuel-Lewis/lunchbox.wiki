@@ -2,7 +2,7 @@
 _Jump to [lbConfig Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbConfig.cpp)_
 
 #### How to use ####
-1. Clone the repo into your project
+1. Download the repo to your project. See [install details](https://github.com/Samuel-Lewis/lunchbox/wiki#install-details) for more.
 2. Include `lbConfig.h` in relevant files.
 3. Use an instance of lbConfig to load your config file with [`read()`](#void-readstdstring-filename)
 4. Get your values using [`.get(string)`](#void-getstdstring-key)
