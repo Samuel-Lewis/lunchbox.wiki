@@ -2,7 +2,7 @@
 _Jump to [lbRNG Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/include/lbRNG.h)_
 
 #### How to use ####
-1. Clone the repo into your project
+1. Download the repo to your project. See [install details](https://github.com/Samuel-Lewis/lunchbox/wiki#install-details) for more.
 2. Include `lbRNG.h` in relevant files.
 3. (Optional), set a seed with [`lbRNG::generateSeed(your_seed_string);`](#string-generateseedstring-newseed)
 4. You're set! To use, call any of the static functions below.
