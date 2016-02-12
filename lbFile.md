@@ -2,7 +2,7 @@
 _Jump to [lbFile Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbFile.cpp)_
 
 #### How to use ####
-1. Include the repo in your project. Please see here for more details.
+1. Download the repo to your project. See [install details](https://github.com/Samuel-Lewis/lunchbox/wiki#install-details) for more.
 2. Include `lbFile.h` in relevant files.
 3. Your set! Now use any of the tools below.
 
