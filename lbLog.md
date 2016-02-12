@@ -2,7 +2,7 @@
 _Jump to [lbLog Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbLog.cpp)_
 
 #### How to use ####
-1. Clone the repo into your project
+1. Download the repo to your project. See [install details](https://github.com/Samuel-Lewis/lunchbox/wiki#install-details) for more.
 2. Include `lbLog.h` in relevant files.
 3. (Optional) Set your log levels by using [`quickSet()`](#void-quicksetint-newloglevel-int-newfileloglevel-int-newquitlevel). 
 4. (Optional) If you want to start logging to an external file, you need to use [`startLog(...)`](#void-startlogstdstring-path-stdstring-filename-bool-addtimestamp)
