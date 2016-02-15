@@ -2,8 +2,7 @@
 _Jump to [lbString Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbString.cpp)_
 
 #### How to use ####
-1. Download the repo to your project. See [install details](https://github.com/Samuel-Lewis/lunchbox/wiki#install-details) for more.
-2. Include `lbString.h` in relevant files.
+1. Download the repo to your project, and include it. See [install details](https://github.com/Samuel-Lewis/lunchbox/wiki#install-details) for more.
 3. You're set! To use, call any of the static functions below.
 
 #### Example ####
