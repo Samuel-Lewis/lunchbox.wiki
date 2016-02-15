@@ -7,7 +7,7 @@ _Jump to [lbConfig Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/sr
 3. You're set! You do not need to load files manually, they will be loaded and cached as they are required.
 
 ##### Config file format #####
-The config file is setup to be simple and lightweight. The format is `<key>=<data>`, where you [`.get(key)`](#void-getstdstring-key) and are returned the corresponding `data`. Any whitespace around the `<key>` or `<data>` is removed.  
+The config file is setup to be simple and lightweight. The format is `<key>=<data>`, where you [`.get(key)`](#type-gettypestdstring-key) and are returned the corresponding `data`. Any whitespace around the `<key>` or `<data>` is removed.  
 `<key>` can be any string, with or without whitespace. A '#' can be used, as long as it's not the first character. Currently there is no way to escape '='.  
 `<data>` follows similar rules, except can include '#' or '=' wherever.  
 
