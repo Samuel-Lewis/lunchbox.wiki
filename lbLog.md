@@ -2,8 +2,7 @@
 _Jump to [lbLog Code](https://github.com/Samuel-Lewis/lunchbox/blob/master/src/lbLog.cpp)_
 
 #### How to use ####
-1. Download the repo to your project. See [install details](https://github.com/Samuel-Lewis/lunchbox/wiki#install-details) for more.
-2. Include `lbLog.h` in relevant files.
+1. Download the repo to your project, and include it. See [install details](https://github.com/Samuel-Lewis/lunchbox/wiki#install-details) for more.
 3. (Optional) Set your log levels by using [`quickSet()`](#void-quicksetint-newloglevel-int-newfileloglevel-int-newquitlevel). 
 4. (Optional) If you want to start logging to an external file, you need to use [`startLog(...)`](#void-startlogstdstring-path-stdstring-filename-bool-addtimestamp)
 5. You're set! To use, call any of log levels (excluding none and all), in capital letters, and pass it a stringstream (or just string). Eg: `ERROR("Can't find " << name);` or `INFO("Created life!");`. Special exception to `MARK()`, where you pass it no message.
